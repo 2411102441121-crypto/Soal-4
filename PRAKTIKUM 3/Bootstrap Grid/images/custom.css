@@ -1,0 +1,10 @@
+.feed-img:hover {
+  opacity: 0.85;                    /* Membuat gambar agak transparan */
+  transform: scale(1.02);           /* Memperbesar gambar sedikit */
+  transition: all 0.3s ease-in-out; /* Animasi */
+}
+.story-circle:hover {
+  border-color: #ff4d6d;  /* Membuat warna border pink */
+  transform: scale(1.1);    /* Memperbesar story saat kursor diarahkan */
+  transition: 0.3s;         /* Amimasi transisi */
+}

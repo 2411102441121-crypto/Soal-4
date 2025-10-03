@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Belajar Gambar</title>
+    </head>
+    <body>
+        <h1>Contoh Gambar dalam HTML</h1>
+
+    <!-- Gambar dengan alt text -->
+    <h2>Gambar Lokal</h2> <!--Menampilkan gambar dari folder lokal (images/sample.jpg).-->
+    <img src="Praktikum 1/sample.jpg" alt="Contoh Gambar" width="300" /> <!--src (lokasi file gambar), alt (teks jika gambar gagal dimuat), width (mengatur lebar gambar dalam piksel).-->
+    <p>Gambar di atas adalah contoh gambar lokal dengan lebar 300px.</p>
+
+    <!-- Gambar dengan ukuran berbeda -->
+    <h2>Gambar dengan Ukuran Berbeda</h2>
+    <img src="images/sample.jpg" alt="Gambar Kecil" width="150" height="100" />
+    <img src="images/sample.jpg" alt="Gambar Sedang" width="250" height="170" /> <!--Menampilkan gambar yang sama dengan ukuran berbeda.-->
+
+    <!-- Gambar dari internet -->
+    <h2>Gambar dari Internet</h2>
+    <img 
+        src="https://via.placeholder.com/300x200/4CAF50/FFFFFF?text=Placeholder" 
+        alt="Placeholder Image" 
+        width="300" 
+    /> <!--Mengambil gambar langsung dari URL internet.-->
+
+    <!-- Gambar sebagai link -->
+        <h2>Gambar sebagai Link</h2>
+        <a href="https://www.google.com">
+            <img 
+                src="https://via.placeholder.com/200x100/2196F3/FFFFFF?text=Click+Me" 
+                alt="Klik gambar ini" 
+            />
+        </a> <!--menggunakan tag <a>, sehingga gambar bisa diklik seperti link menuju Google.-->
+    
+    <!-- Figure dan figcaption -->
+    <h2>Gambar dengan Caption</h2>
+    <figure> <!--<figure> (digunakan untuk mengelompokkan gambar dengan keterangannya).-->
+        <img 
+        src="https://via.placeholder.com/400x250/FF9800/FFFFFF?text=Beautiful+Sunset" 
+        alt="Sunset" 
+        width="400" 
+        />
+        <figcaption>Pemandangan matahari terbenam yang indah</figcaption> <!--teks penjelas (caption).-->
+    </figure>
+
+    <!-- Note: Buat folder images jika ingin menggunakan gambar lokal -->
+    <p>
+        <em
+            >Note: Untuk gambar lokal, buatlah folder "images" di dalam folder ini 
+            dan masukkan file gambar (sample.jpg)</em
+        > <!--<em> (teks miring) = intruksi menyimpan gambar lokal.-->
+    </p>
+    </body>
+</html>

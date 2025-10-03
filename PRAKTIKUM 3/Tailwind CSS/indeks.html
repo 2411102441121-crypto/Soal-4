@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Instagram - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-gray-900">
+    <!-- Header -->
+    <header class="border-b">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+        <h1 class="font-bold text-lg">li1_ackrmn</h1>
+      </div>
+    </header>
+
+    <!-- Profile -->
+    <section class="max-w-5xl mx-auto px-4 py-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="flex justify-center md:justify-start order-1 md:order-1">
+        <img
+          src="profile.jpg"
+          alt="Profile picture"
+          class="w-32 h-32 rounded-full object-cover"
+        />
+      </div>
+
+      <!-- Bio -->
+<div class="md:col-span-2 order-2 md:order-2">
+  <div class="flex flex-col md:flex-row md:items-center md:space-x-4">
+    <h2 class="text-2xl font-semibold">Aulia Neha Iswantoro</h2>
+    
+    <!-- responsif -->
+    <div class="flex space-x-2 mt-2 md:mt-0">
+      <button
+        class="px-3 py-1 bg-blue-500 text-white rounded-md text-sm md:text-base"
+      >Follow
+      </button>
+      <button
+        class="hidden md:inline-block px-3 py-1 border rounded-md text-sm md:text-base"
+      >Edit Profile
+      </button>
+    </div>
+  </div>
+
+  <div class="flex space-x-6 mt-4">
+    <span><strong>12</strong> posts</span>
+    <span><strong>350</strong> followers</span>
+    <span><strong>304</strong> following</span>
+  </div>
+  <p class="mt-4">
+            ليس شخصًا جيدًا ولكن يحاول أن يكون أفضل<br>
+            💞 "bukan orang baik tapi berusaha menjadi lebih baik"
+  </p>
+</div>
+    </section>
+
+    <!-- Sorotan -->
+    <section class="max-w-5xl mx-auto px-4 py-4 flex space-x-6 overflow-x-auto">
+  <div class="flex flex-col items-center flex-shrink-0">
+    <img src="story1.jpg" class="w-16 h-16 rounded-full border" />
+    <span class="text-sm mt-1">🎀</span>
+  </div>
+  <div class="flex flex-col items-center flex-shrink-0">
+    <img src="story2.jpg" class="w-16 h-16 rounded-full border" />
+    <span class="text-sm mt-1">fmly💗</span>
+  </div>
+</section>
+
+    <!-- Feed -->
+    <section class="max-w-5xl mx-auto px-4 py-4">
+  <div class="grid grid-cols-3 gap-[2px]">
+    <img src="feed1.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed2.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed3.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed4.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed5.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed6.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed7.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed8.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed9.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed10.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed12.jpg" class="w-full aspect-square object-cover" />
+    <img src="feed13.jpg" class="w-full aspect-square object-cover" />
+  </div>
+</section>
+
+  </div>
+</section>
+
+  </div>
+</section>
+
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="max-w-5xl mx-auto px-4 py-8 text-xs text-gray-500">
+      <div class="flex flex-wrap gap-2">
+        <a href="#">About</a>
+        <a href="#">Help</a>
+        <a href="#">Press</a>
+        <a href="#">API</a>
+        <a href="#">Jobs</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+      <p class="mt-4">© 2025 Profile Instagram</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+body {
+    background: #8fffd5;
+    font-family: Arial, sans-serif;
+}
+
+#wrapper {
+    width: 800px;
+    margin: auto;
+}
+
+/* style menu utama */
+#menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: green;
+}
+
+#menu ul li {
+    float: left;
+    position: relative;
+}
+
+#menu ul li a {
+    display: block;
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+    background: green;
+}
+
+#menu ul li a:hover {
+    background: darkgreen;
+}
+
+/* submenu */
+#menu li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 0;
+    margin: 0;
+    background: #333;
+    min-width: 200px;
+}
+
+#menu li:hover ul {
+    display: block;
+}
+
+#menu li ul li {
+    float: none;
+    border-bottom: 1px solid #444;
+}
+
+#menu li ul li a {
+    background: #3b3b3b;
+    padding: 8px 15px;
+}
+
+#menu li ul li a:hover {
+    background: #666;
+}
+
+/* About Me styling */
+.about {
+    color: white;
+    padding: 10px;
+}
+.about img {
+    width: 100px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}

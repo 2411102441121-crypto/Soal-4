@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Instagram - Bootstrap 5</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="custom.css" rel="stylesheet">
+  <style>
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    .bio {
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+    .story-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ccc;
+    }
+    .feed-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-4">
+
+    <!-- Header Profil -->
+    <header class="row align-items-center mb-4">
+      <!-- Foto profil -->
+      <div class="col-12 col-md-4 text-center order-1 order-md-0">
+        <img src="profile.jpg" alt="Profile" class="profile-img">
+      </div>
+
+      <!-- Nama profil -->
+      <div class="col-12 col-md-8">
+        <div class="row">
+          <div class="col-12 d-flex flex-wrap align-items-center gap-2">
+            <h2 class="me-3 mb-0">li1_ackrmn</h2>
+            
+            <!-- responsif -->
+            <div class="d-flex flex-column flex-md-row gap-2">
+              <button class="btn btn-primary btn-sm order-2 order-md-1 w-100 w-md-auto">Follow</button>
+              <button class="btn btn-outline-secondary btn-sm order-1 order-md-2 w-100 w-md-auto">Edit Profile</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Posts, Followers, Following -->
+        <div class="d-flex gap-3 mt-3 justify-content-center justify-content-md-start">
+          <span><strong>13</strong> posts</span>
+          <span><strong>350</strong> followers</span>
+          <span><strong>304</strong> following</span>
+        </div>
+
+        <!-- Bio -->
+        <div class="mt-2 bio">
+          <p>
+            Aulia Neha Iswantoro<br>
+            ليس شخصًا جيدًا ولكن يحاول أن يكون أفضل<br>
+            💞 "bukan orang baik tapi berusaha menjadi lebih baik"
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sorotan (offset + nesting) -->
+    <section class="row mb-4">
+      <div class="col-12 offset-md-1 col-md-10">
+        <div class="row justify-content-center g-3">
+          <div class="col-3 col-sm-2 text-center">
+            <img src="story1.jpg" class="story-circle" alt="story">
+            <p class="small">🎀</p>
+          </div>
+          <div class="col-3 col-sm-2 text-center">
+            <img src="story2.jpg" class="story-circle" alt="story">
+            <p class="small">fmly💗</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feed Foto -->
+    <section class="row g-2">
+      <!-- Mobile 1 kolom, Tablet 2-3, Desktop 4-6 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed1.jpg" class="feed-img" alt="foto">
+        </div>  
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed2.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed3.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed4.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed5.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed6.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed7.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed8.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed9.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed10.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed11.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed12.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+        <div class="card">
+        <img src="feed13.jpg" class="feed-img" alt="foto">
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center mt-4 py-3 border-top">
+      <p class="mb-0">© 2025 Profil Instagram with Bootstrap 5</p>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
